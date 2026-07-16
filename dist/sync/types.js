@@ -1,0 +1,1 @@
+export const FIGMA_SYNC_STATE_VERSION = 1;
